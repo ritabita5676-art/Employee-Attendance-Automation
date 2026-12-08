@@ -1,0 +1,9 @@
+employee_id,employee_name,date,check_in,check_out
+E001,John Smith,2026-12-07,08:55,17:00
+E002,Sarah Johnson,2026-12-07,09:30,17:15
+E003,David Brown,2026-12-07,08:45,16:45
+E004,Emma Wilson,2026-12-07,09:10,
+E005,Michael Clark,2026-12-07,09:00,17:00
+E006,Olivia Taylor,2026-12-07,09:20,16:30
+E007,James Wilson,2026-12-07,08:50,17:10
+E008,Sophia Davis,2026-12-07,09:05,17:05

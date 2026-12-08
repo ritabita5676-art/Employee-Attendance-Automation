@@ -1,0 +1,8 @@
+Employee Attendance Summary
+===========================
+Rows processed: 12
+Valid records: 9
+Invalid records: 3
+Late arrivals: 2
+Incomplete records: 2
+Total recorded working hours: 54.95

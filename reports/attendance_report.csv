@@ -1,0 +1,10 @@
+employee_id,employee_name,date,check_in,check_out,working_hours,status
+E101,Avery Patel,2026-12-08,08:52,17:00,8.13,Present
+E102,Jordan Lee,2026-12-08,09:15,17:15,8.00,Present
+E103,Morgan Chen,2026-12-08,09:16,17:00,7.73,Late
+E104,Riley Khan,2026-12-08,09:05,,,Incomplete
+E105,Casey Morgan,2026-12-08,,17:10,,Incomplete
+E106,Taylor Reed,2026-12-08,09:00,16:30,7.50,Present
+E109,Quinn Davis,2026-12-08,09:10,17:05,7.92,Present
+E110,Robin Shah,2026-12-08,09:20,17:00,7.67,Late
+E111,Sam Ellis,2026-12-08,09:00,17:00,8.00,Present

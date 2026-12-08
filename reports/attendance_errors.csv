@@ -1,0 +1,4 @@
+row_number,employee_id,reason
+8,E107,Check-in is not a valid time
+9,E108,Check-out must be later than check-in
+13,E111,Duplicate employee_id and date combination

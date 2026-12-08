@@ -1,0 +1,13 @@
+employee_id,employee_name,date,check_in,check_out
+E101,Avery Patel,2026-12-08,08:52,17:00
+E102,Jordan Lee,2026-12-08,09:15,17:15
+E103,Morgan Chen,2026-12-08,09:16,17:00
+E104,Riley Khan,2026-12-08,09:05,
+E105,Casey Morgan,2026-12-08,,17:10
+E106,Taylor Reed,2026-12-08,09:00,16:30
+E107,Jamie Brooks,2026-12-08,25:99,17:00
+E108,Alex Rivera,2026-12-08,08:45,08:30
+E109,Quinn Davis,2026-12-08,09:10,17:05
+E110,Robin Shah,2026-12-08,09:20,17:00
+E111,Sam Ellis,2026-12-08,09:00,17:00
+E111,Sam Ellis,2026-12-08,09:05,17:05
